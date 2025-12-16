@@ -13,8 +13,27 @@
 ////////////////////////*/
 
 /* ------------------------------- 1. Global Styles -------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'roboto', serif;
+}
+:root {
+    --main-purple: #5722CD; /*   Background    */
+    --main-blue: #4845E4; /*   Background    */
+    --main-pink: #ED4385; /*   Buttons    */
+    --main-black: #0C0C0C; /*   Text    */
+    --main-grey: #7A7A7A; /*   Service tile text    */
+    --main-light-purple: #F2F0FF; /*   Big floating words like "Hello"    */
+}
 
 /* ------------------------------- 2. Typography ----------------------------------- */
+h1, h2, h3, h4, h5, h6{
+    font-family: 'Merriweather', serif;
+}
 
 /* ------------------------------- 3. Layout --------------------------------------- */
 
@@ -25,6 +44,25 @@
 /* ------------------------------- 4. Areas ---------------------------------------- */
 
 /* --------------- 4.1 Header ------------------------- */
+nav{
+    display: flex;
+    justify-content: flex-end;
+}
+nav ul{
+    background-color: var(--main-grey);
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+nav li{
+    list-style: none;
+    padding: 35px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+}
 
 /* --------------- 4.2 Introduction ------------------- */
 
